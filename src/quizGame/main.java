@@ -29,8 +29,8 @@ public class main {
 				  			  {"1. Jupiter", "2. Uranus", "3. Saturn", "4. Earth"},
 				  			  {"1. Pie", "2. Cupcake", "3. Perimeter", "4. PI"},
 				  			  {"1. Parallelogram", "2. Diamond", "3. Circle", "4. Triangle"},
-				  			  {"1. Millenium", "2. Decade", "3. Centry", "4. there is no name"},
-				  			  {"1. Verb", "2. Noun", "3. Adjective", "Adverb"}
+				  			  {"1. Millenium", "2. Decade", "3. Century", "4. there is no name"},
+				  			  {"1. Verb", "2. Noun", "3. Adjective", "4. Adverb"}
 				  			  };
 		
 		int[] answers = {4, 4, 1, 3, 2};
